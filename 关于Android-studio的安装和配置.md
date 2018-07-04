@@ -1,5 +1,7 @@
-# * 下载地址
+# * Android studio下载地址
 https://developer.android.com/studio/
+# * JDK下载地址
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 # * 安装配置
 ## 问题1：
 Failed to open zip file.

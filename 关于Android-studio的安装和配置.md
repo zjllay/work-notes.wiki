@@ -16,3 +16,4 @@ Re-download dependencies and sync project (requires network)
 1. 找到用户目录，然后找到.gradle文件夹，删掉后重新打开Android studio
 ### gradle文件下载
 1. https://gradle.org/
+2. http://services.gradle.org/distributions/
